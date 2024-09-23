@@ -12,4 +12,8 @@ Workspace:
 
 ![Screenshot 2024-09-23 142707](https://github.com/user-attachments/assets/3ed198aa-2545-4dfb-9431-8df51d268c22)
 
+DHCP Config:
+
+![Screenshot 2024-09-23 150909](https://github.com/user-attachments/assets/b0522e71-03c2-4a1f-a467-dc6465c95504)
+
 
