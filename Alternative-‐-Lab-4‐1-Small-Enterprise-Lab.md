@@ -1,0 +1,1 @@
+As for this lab, I was unable to attend class at this time, and with the alternate lab, I was unable to successfully identify the correct switches used, and could not complete this lab.
