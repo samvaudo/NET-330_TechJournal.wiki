@@ -15,3 +15,25 @@ Then set the static NAT rule by
 
 # Lab 6-2
 
+Deliverable:
+
+![lab 6-2](https://github.com/user-attachments/assets/29353f74-6180-480d-9e9e-ac9cbe15ce89)
+
+To configure PAT:
+
+Set the NAT Interface Inside and Outside as above.
+
+Create an Address pool:
+*     ip nat pool <pool name> <public IP 1> <public IP 2 netmask <mask>
+Create access-list to define internal IP
+*     access-list 1 permit <inside network> <reverse mask of inside>
+Assign pool and access-list to merge into a nat statement
+*     ip nat inside source list 1 pool <pool name> overload
+To check, enter the following into the Router# terminal:
+*     show ip nat translations
+
+# Lab 3
+
+Deliverable:
+
+
