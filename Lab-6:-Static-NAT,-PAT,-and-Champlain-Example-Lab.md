@@ -32,7 +32,7 @@ Assign pool and access-list to merge into a nat statement
 To check, enter the following into the Router# terminal:
 *     show ip nat translations
 
-# Lab 3
+# Lab 6-3
 
 Deliverable:
 
