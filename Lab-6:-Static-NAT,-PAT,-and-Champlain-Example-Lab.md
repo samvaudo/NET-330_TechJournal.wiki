@@ -37,3 +37,5 @@ To check, enter the following into the Router# terminal:
 Deliverable:
 
 [Packet Tracer LInk](https://github.com/samvaudo/NET-330_TechJournal/blob/main/NET-330%20NAT%20Lab%20-%20Sam%20Vaudo.pkt)
+
+For PAT, you have to access-list ALL of the private networks for multiple networks.
