@@ -1,1 +1,2 @@
-1
+Assignment in class: WEST2
+
