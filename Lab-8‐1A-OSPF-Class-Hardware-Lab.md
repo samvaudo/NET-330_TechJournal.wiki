@@ -2,6 +2,8 @@ Assignment in class: WEST2
 
 Objective: Configure a WEST2 Router to connect to EAST2 and DC2 given the network configuration  and table below:
 
+![image](https://github.com/user-attachments/assets/3ea81728-5188-4ad7-a711-6291387e63a5)
+
 
 Network Name | Network Address | Subnet Mask | Default Gateway | Router acting as Gateway
 -- | -- | -- | -- | --
