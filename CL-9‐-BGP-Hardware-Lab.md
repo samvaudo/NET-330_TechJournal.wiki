@@ -52,6 +52,9 @@ Submission:
 ===
 Deliverable 1:
 
+![Screenshot 2024-10-28 152730](https://github.com/user-attachments/assets/b2d49298-cfff-45c0-95df-16d5f5190cb5)
+
+**Figure 1:** Screenshot of the routing table on the Vermont-ISP router showing the BGP Routes successfully configured.
 
 Deliverable 2:
 
