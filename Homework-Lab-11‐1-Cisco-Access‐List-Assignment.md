@@ -2,7 +2,7 @@ Deliverable 1:
 
 ![d1](https://github.com/user-attachments/assets/611e8aa6-1e59-41a9-b365-747bc374161d)
 
-Step 2 is showing incorrect, however, the pings are correct for this assignment
+Step 3 is showing incorrect, however, the pings are correct for this assignment
 
 ![d1proof](https://github.com/user-attachments/assets/eb53f409-bc20-460c-b189-408bf832d47e)
 
@@ -31,3 +31,7 @@ To apply to a interface
 
 1. `router(config)# interface <interface name>`
 2. `router(config-if)# ip access-group <list name> <in/out>` 
+
+Reflection:
+
+The main issue came with step 3, as the configuration was a little confusing. In the end, the error occuring came down to whether or not I used the title `host` or the actual wildcard mask of the destination. 
